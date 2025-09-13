@@ -1,0 +1,7 @@
+<suite name = "BVT Test Suite">
+    <test name = "BVT">
+        <classes>
+            <class name = "testcase.MyfirstTest"/>
+        </classes>
+    </test>
+</suite>
